@@ -1,0 +1,48 @@
+# 依赖
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-store/
+
+# 构建输出
+dist/
+dist-ssr/
+*.local
+
+# 编辑器目录和文件
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 日志文件
+logs
+*.log
+
+# 操作系统文件
+Thumbs.db
+.DS_Store
+
+# Docker
+.dockerignore
+
+# Git
+.git
+
+# 其他
+*.zip
+*.tar.gz
+.cache

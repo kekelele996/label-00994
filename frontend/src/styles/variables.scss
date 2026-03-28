@@ -1,0 +1,17 @@
+// Global SCSS Variables
+$primary-color: #4f46e5;
+$success-color: #10b981;
+$warning-color: #f59e0b;
+$danger-color: #ef4444;
+$text-color-primary: #1e293b;
+$text-color-secondary: #64748b;
+$bg-color: #f8fafc;
+$menu-width: 240px;
+$header-height: 64px;
+
+:root {
+  --el-color-primary: #{$primary-color};
+  --el-color-success: #{$success-color};
+  --el-color-warning: #{$warning-color};
+  --el-color-danger: #{$danger-color};
+}
